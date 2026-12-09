@@ -10,26 +10,31 @@
  */
 public class OddSum {
 
-    public static void main(String[] args) {
-        int[] numbers = {10, 20, 30, 40, 50};
-        // Values at odd indices are 20 (index 1) and 40 (index 3), so this
-        // should print 60 once you have implemented oddSum correctly.
-        System.out.println("Sum of values at odd indices: " + oddSum(numbers));
-    }
+  /**
+   * Runs a small demonstration of this exercise.
+   *
+   * @param args unused
+   */
+  public static void main(String[] args) {
+    int[] numbers = {10, 20, 30, 40, 50};
+    // Values at odd indices are 20 (index 1) and 40 (index 3), so this
+    // should print 60 once you have implemented oddSum correctly.
+    System.out.println("Sum of values at odd indices: " + oddSum(numbers));
+  }
 
-    /**
-     * Returns the sum of all integers stored at ODD indices of {@code arr}
-     * (index 1, 3, 5, ...). If there are no odd indices (e.g. an array of
-     * length 0 or 1), returns 0.
-     *
-     * @param arr an array of integers
-     * @return the sum of all integers at odd indices in arr
-     */
-    public static int oddSum(int[] arr) {
-        int total = 0;
-        for (int i = 1; i < arr.length; i += 2) {
-            total += arr[i];
-        }
-        return total;
+  /**
+   * Returns the sum of all integers stored at ODD indices of {@code arr}
+   * (index 1, 3, 5, ...). If there are no odd indices (e.g. an array of
+   * length 0 or 1), returns 0.
+   *
+   * @param arr an array of integers
+   * @return the sum of all integers at odd indices in arr
+   */
+  public static int oddSum(int[] arr) {
+    int total = 0;
+    for (int i = 1; i < arr.length; i += 2) {
+      total += arr[i];
     }
+    return total;
+  }
 }
